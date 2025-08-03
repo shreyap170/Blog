@@ -19,11 +19,4 @@ This project provides a comprehensive blogging platform backend where users can 
 - Pagination for scalability
 - RESTful API design
 
-## Setup and Installation
-
-(To be filled with detailed instructions)
-
-## API Endpoints
-
-(To be filled with detailed endpoint documentation)
 
